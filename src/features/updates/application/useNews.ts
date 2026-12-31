@@ -4,15 +4,12 @@ import {
   fetchUpdateReleases,
   loadNewsSeenVersion,
   saveNewsSeenVersion,
-  trackEvent,
 } from "@/core/services";
 import {
   isNewsUnread,
   pickVisibleReleases,
   type UpdateRelease,
 } from "../domain/types";
-
-export type NewsOpenSource = "nav" | "mobile_button" | "about";
 
 // One shared "last opened" version, so the nav, the mobile button and
 // About agree on the dot.
@@ -48,8 +45,7 @@ export function useNews() {
   const [releases, setReleases] = useState<UpdateRelease[]>([]);
   const [isLoading, setIsLoading] = useState(false);
 
-  const open = async (source: NewsOpenSource): Promise<boolean> => {
-    trackEvent("news_open", { source, app_release: APP_VERSION });
+  const open = async (): Promise<boolean> => {
     markSeen(APP_VERSION);
     setIsLoading(true);
     const loaded = await loadReleases();

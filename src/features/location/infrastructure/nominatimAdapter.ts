@@ -1,5 +1,4 @@
 import type { ICache } from "@/core/cache/ports";
-import { trackEvent } from "@/shared/utils/analytics";
 import type { IHttp } from "@/core/http/ports";
 import type { IGeocodePort } from "../domain/ports";
 import type { SearchResult } from "../domain/types";
@@ -81,8 +80,6 @@ export function createNominatimAdapter(
 
     const promise = waitForRequestSlot(signal)
       .then(() => {
-        // Count real requests only (no query text): cached/shared ones skip this.
-        trackEvent("location_search");
         return http.get(url, { headers: { Accept: "application/json" }, signal }, 16_000);
       })
       .then(async (response) => {
@@ -166,8 +163,6 @@ export function createNominatimAdapter(
 
     const promise = waitForRequestSlot()
       .then(() => {
-        // Count real requests only (no coordinates).
-        trackEvent("place_name_lookup");
         return http.get(url, { headers: { Accept: "application/json" } }, 16_000);
       })
       .then(async (response) => {

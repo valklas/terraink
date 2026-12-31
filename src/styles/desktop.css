@@ -54,8 +54,6 @@
     padding: 0;
     margin: 0;
     height: 100vh;
-    /* AdSense forces `height: auto !important` on every ancestor of an ad;
-       min/max keep the shell one viewport tall regardless. */
     min-height: 100vh;
     max-height: 100vh;
     overflow: hidden;
@@ -975,26 +973,6 @@
     transform: translateY(-50%);
     white-space: nowrap;
     margin: 0;
-  }
-
-  /* Desktop right panel — holds the sidebar ads */
-  .app-shell > .preview-panel .desktop-right-panel {
-    position: absolute;
-    /* The panel starts below the 62px header. */
-    top: calc(var(--side-columns-top) - 62px);
-    right: 14px;
-    /* Room for a 320px ad plus the padding and border of its frame. */
-    width: 344px;
-    /* Ends 24px above the download button, so an ad never reaches it. */
-    bottom: 120px;
-    z-index: 16;
-    display: flex;
-    flex-direction: column;
-    pointer-events: none;
-  }
-
-  .app-shell > .preview-panel .sidebar-ad {
-    pointer-events: auto;
   }
 
   /* ── Current settings: bottom left, below the open tab ── */

@@ -4,8 +4,8 @@ export const LEGAL_DOC_EVENT = "terraink:legal-doc";
 
 /**
  * Static pages generated at build time by the `legal-pages` Vite plugin.
- * Links point here so the policies have a real, crawlable URL (ad networks
- * require it); the click handler opens the in-app modal instead for users.
+ * Links point here so the policies have a real, crawlable URL; the click
+ * handler opens the in-app modal instead for users.
  */
 export const LEGAL_DOC_PAGES: Record<LegalDocType, string> = {
   privacy: "/privacy",

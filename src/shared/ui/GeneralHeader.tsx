@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { InfoIcon } from "@/shared/ui/Icons";
 import SocialLinkGroup from "@/shared/ui/SocialLinkGroup";
 import { useAppTheme } from "@/features/appTheme/application/useAppTheme";
+import { APP_NAME } from "@/core/config";
 
 interface GeneralHeaderProps {
   onAboutOpen: () => void;
@@ -13,13 +14,15 @@ export default function GeneralHeader({ onAboutOpen }: GeneralHeaderProps) {
   return (
     <header className="general-header">
       <div className="desktop-brand">
-        <img
-          className="desktop-brand-logo brand-logo"
-          src={logo}
-          alt={t("shell.header.logoAlt")}
-        />
+        {logo ? (
+          <img
+            className="desktop-brand-logo brand-logo"
+            src={logo}
+            alt={t("shell.header.logoAlt")}
+          />
+        ) : null}
         <div className="desktop-brand-copy brand-copy">
-          <h1 className="desktop-brand-title">Terraink</h1>
+          <h1 className="desktop-brand-title">{APP_NAME}</h1>
           <p className="desktop-brand-kicker app-kicker">
             {t("shell.header.tagline")}
           </p>

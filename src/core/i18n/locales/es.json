@@ -5,7 +5,7 @@
       "done": "Listo"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Finki",
       "pin": "Pin",
       "heart": "Corazón",
       "home": "Casa",
@@ -152,12 +152,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Instala Terraink para acceder más rápido y disfrutar de una mejor experiencia.",
+      "deferred": "Instala Finki para acceder más rápido y disfrutar de una mejor experiencia.",
       "addToHomeScreen": "Añadir a inicio",
       "maybeLater": "Luego",
       "diagnostics": "Diagnóstico",
       "iosHint": "Toca <share/> y luego <strong>Añadir a pantalla de inicio</strong> para acceder más rápido y disfrutar de una mejor experiencia.",
-      "androidHint": "Para acceder más rápido y disfrutar de una mejor experiencia, instala Terraink desde el menú del navegador: <strong>Instalar app</strong> o <strong>Añadir a pantalla de inicio</strong>"
+      "androidHint": "Para acceder más rápido y disfrutar de una mejor experiencia, instala Finki desde el menú del navegador: <strong>Instalar app</strong> o <strong>Añadir a pantalla de inicio</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Diagnóstico de instalación",
@@ -278,7 +278,7 @@
       "longitude": "Longitud (opcional)"
     },
     "geo": {
-      "deniedNative": "El acceso a la ubicación está bloqueado. Activa la ubicación para Terraink en los Ajustes de tu dispositivo e inténtalo de nuevo.",
+      "deniedNative": "El acceso a la ubicación está bloqueado. Activa la ubicación para Finki en los Ajustes de tu dispositivo e inténtalo de nuevo.",
       "deniedBrowser": "El acceso a la ubicación está bloqueado. Activa el permiso de ubicación en los ajustes de tu navegador e inténtalo de nuevo.",
       "unsupported": "Este navegador no admite la ubicación.",
       "insecure": "La ubicación requiere una conexión segura (HTTPS).",
@@ -415,7 +415,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink celebra {{name}}",
+      "title": "Finki celebra {{name}}",
       "hint": "Prueba los nuevos temas.",
       "switch": "Temas de {{name}}",
       "tabHint": "Puedes cambiarlo cuando quieras en la pestaña Efectos."
@@ -599,15 +599,6 @@
       "fullDescription": "Usa las dimensiones completas a 300 DPI. Las exportaciones grandes pueden consumir más memoria o fallar.",
       "cancel": "Cancelar"
     },
-    "support": {
-      "close": "Cerrar",
-      "headline": "✨ ¡Tu póster está listo!",
-      "text": "Sigue a Terraink en Instagram para descubrir ideas de mapas, consejos de diseño y las últimas novedades, y enseña los pósteres que crees.",
-      "followUs": "Síguenos",
-      "videoText": "¿Quieres sacarle más partido a Terraink? Mira la guía de 6 minutos de todos los menús.",
-      "videoWatch": "Ver en YouTube",
-      "videoAlt": "Videoguía de Terraink"
-    },
     "errors": {
       "mapNotReady": "El mapa no está listo.",
       "exportFailed": "Error al exportar.",
@@ -669,8 +660,7 @@
     "footer": {
       "imprint": "Aviso legal",
       "privacy": "Privacidad",
-      "cookieSettings": "Cookies",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Hecho con <heart>❤︎</heart> en Hannover, Alemania",
+      "madeWith": "Finki v{{version}} | © 2026 | Hecho con <heart>❤︎</heart> en Hannover, Alemania",
       "mapData": "Datos del mapa © <link>colaboradores de OpenStreetMap</link>",
       "moreAttribution": "Más atribuciones"
     },
@@ -697,25 +687,22 @@
       "done": "Listo",
       "close": "Cerrar {{title}}"
     },
-    "ad": {
-      "label": "Publicidad"
-    },
     "about": {
-      "dialog": "Acerca de Terraink"
+      "dialog": "Acerca de Finki"
     },
     "info": {
       "helpTitle": "Ayúdanos",
-      "helpCopy": "Terraink funciona 100% en tu navegador y es de código abierto. ¡Ayúdanos a construir el futuro del arte con mapas contribuyendo a nuestra hoja de ruta!",
+      "helpCopy": "Finki funciona 100% en tu navegador y es de código abierto. ¡Ayúdanos a construir el futuro del arte con mapas contribuyendo a nuestra hoja de ruta!",
       "supportProject": "Apoyar",
       "spreadWord": "Compartir",
       "supportMission": "Apoyar",
       "githubRepo": "GitHub",
-      "openRepo": "Abrir el repositorio de Terraink en GitHub",
-      "starRepo": "Dar estrella a Terraink en GitHub",
+      "openRepo": "Abrir el repositorio de Finki en GitHub",
+      "starRepo": "Dar estrella a Finki en GitHub",
       "star": "Estrella",
       "donate": "Donar",
-      "donateLabel": "Apoya Terraink y dona para mantenerlo gratis",
-      "follow": "Sigue a Terraink en {{network}}",
+      "donateLabel": "Apoya Finki y dona para mantenerlo gratis",
+      "follow": "Sigue a Finki en {{network}}",
       "credits": "Incluye los créditos para ayudar a otros a descubrir la herramienta",
       "builtWith": {
         "title": "Hecho con",
@@ -731,7 +718,7 @@
       "githubRepository": "Repositorio de GitHub"
     },
     "header": {
-      "logoAlt": "Logotipo de Terraink",
+      "logoAlt": "Logotipo de Finki",
       "tagline": "Creador gratuito de pósteres y fondos con mapas",
       "about": "Acerca de"
     },
@@ -759,7 +746,7 @@
       "doneEditing": "Listo"
     },
     "donate": {
-      "intro": "Apoya a Terraink y a los proyectos abiertos en los que se basa. Los enlaces se abren en una pestaña nueva."
+      "intro": "Apoya a Finki y a los proyectos abiertos en los que se basa. Los enlaces se abren en una pestaña nueva."
     }
   },
   "updates": {
@@ -799,7 +786,7 @@
     "error": "No se pudo cargar este documento. Inténtalo de nuevo más tarde."
   },
   "meta": {
-    "title": "Terraink: Creador de pósters y fondos de mapas",
+    "title": "Finki: Creador de pósters y fondos de mapas",
     "description": "Generador online gratis de pósters y fondos de pantalla de mapas. Diseña arte de mapas personalizado y listo para imprimir de cualquier ciudad o lugar, y expórtalo en PNG, PDF o SVG. Sin registro."
   },
   "hints": {

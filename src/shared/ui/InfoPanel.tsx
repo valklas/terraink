@@ -1,7 +1,6 @@
 import { useTranslation } from "react-i18next";
 import DonateLink from "@/shared/ui/DonateLink";
 import { useRepoStars } from "@/shared/hooks/useRepoStars";
-import { trackEvent } from "@/shared/utils/analytics";
 import {
   REPO_URL,
   REPO_API_URL,
@@ -88,7 +87,6 @@ function HelpUsGrowSection({
                 target="_blank"
                 rel="noreferrer"
                 aria-label={t("shell.info.openRepo")}
-                onClick={() => trackEvent("github_click")}
               >
                 <GitHubIcon className="badge-icon" />
                 <span>{t("shell.info.githubRepo")}</span>
@@ -177,7 +175,7 @@ function HelpUsGrowSection({
   );
 }
 
-/* ── Built with: the services and data Terraink relies on ── */
+/* ── Built with: the services and data Finki relies on ── */
 
 const SERVICE_CREDITS = [
   { name: "OpenStreetMap", roleKey: "shell.info.builtWith.mapData", href: "https://www.openstreetmap.org/copyright" },

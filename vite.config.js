@@ -56,67 +56,12 @@ function themePreviewsPlugin() {
 }
 
 /**
- * Wires up AdSense: the account meta tag in index.html, and the ads.txt
- * seller line that authorises Google to sell this site's inventory.
- *
- * The ad script itself is added by the app (core/ads) once the startup
- * window closes, so nothing loads behind it. The meta tag keeps the site
- * verified for AdSense. Emitted from here so an unset client ID omits it
- * entirely instead of leaving a literal %VITE_…% placeholder.
- */
-function adsensePlugin() {
-  const SCRIPT_MARKER = "<!-- adsense-script -->";
-
-  let resolvedConfig;
-
-  return {
-    name: "adsense",
-    configResolved(config) {
-      resolvedConfig = config;
-    },
-    transformIndexHtml(html) {
-      const client = String(
-        resolvedConfig.env.VITE_ADSENSE_AD_CLIENT ?? "",
-      ).trim();
-      return html.replace(
-        SCRIPT_MARKER,
-        client
-          ? `<meta name="google-adsense-account" content="${client}" />`
-          : "",
-      );
-    },
-    closeBundle() {
-      const publisherId = String(
-        resolvedConfig.env.VITE_ADSENSE_PUBLISHER_ID ?? "",
-      ).trim();
-      if (!publisherId) {
-        console.warn(
-          "[adsense] VITE_ADSENSE_PUBLISHER_ID is not set — skipping ads.txt",
-        );
-        return;
-      }
-      const outDir = path.resolve(
-        resolvedConfig.root,
-        resolvedConfig.build.outDir,
-      );
-      fs.writeFileSync(
-        path.join(outDir, "ads.txt"),
-        `google.com, ${publisherId}, DIRECT, f08c47fec0942fa0\n`,
-        "utf8",
-      );
-      console.log("[adsense] wrote ads.txt");
-    },
-  };
-}
-
-/**
  * Renders the legal markdown docs from the meta repo into standalone HTML
  * pages at /privacy and /imprint (served from disk in builds, on demand in dev).
  *
  * The in-app modal fetches the same markdown live, so users always see the
  * current text; these static pages exist so the policies have a real,
- * crawlable URL — ad networks require the privacy policy to be linked from
- * the homepage, and a JS-only modal is invisible to their reviewers.
+ * crawlable URL, and a JS-only modal is invisible to search engines.
  */
 function legalPagesPlugin() {
   const DOCS = [
@@ -137,8 +82,8 @@ function legalPagesPlugin() {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${title} – Terraink</title>
-    <link rel="icon" type="image/svg+xml" href="/assets/logo.svg" />
+    <title>${title} – Finki</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/finki.svg" />
     <style>
       body {
         margin: 0;
@@ -163,7 +108,7 @@ function legalPagesPlugin() {
   </head>
   <body>
     <main>
-      <a class="back-link" href="/">&larr; Back to Terraink</a>
+      <a class="back-link" href="/">&larr; Back to Finki</a>
 ${body}
     </main>
   </body>
@@ -259,7 +204,7 @@ ${body}
           console.log(`[legal-pages] wrote /${doc.slug}`);
         } catch (error) {
           // Don't fail the build on a transient fetch problem, but make it
-          // loud — a missing policy page breaks ad-network review.
+          // loud — a missing policy page should be visible during builds.
           console.warn(
             `[legal-pages] FAILED to build /${doc.slug}: ${error.message}`,
           );
@@ -435,7 +380,6 @@ export default defineConfig({
   plugins: [
     themePreviewsPlugin(),
     react(),
-    adsensePlugin(),
     legalPagesPlugin(),
     campaignsPlugin(),
     featureHintsPlugin(),

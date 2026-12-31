@@ -31,17 +31,8 @@ import {
 import InstallPrompt from "@/features/install/ui/InstallPrompt";
 import { useSwipeDown } from "@/shared/hooks/useSwipeDown";
 import StartupLocationModal from "@/features/location/ui/StartupLocationModal";
-import { loadAds } from "@/core/services";
-import LocationMobileAd from "@/features/ads/ui/LocationMobileAd";
-import { useIsDesktopLayout } from "@/shared/hooks/useIsDesktopLayout";
 import { CheckIcon } from "@/shared/ui/Icons";
-import SupportModal from "@/features/export/ui/SupportModal";
-import {
-  SUPPORT_PROMPT_EVENT,
-  type SupportPromptState,
-} from "@/features/export/application/useExport";
-import { useSessionAnalytics } from "@/features/export/application/useSessionAnalytics";
-import { useNews, type NewsOpenSource } from "@/features/updates/application/useNews";
+import { useNews } from "@/features/updates/application/useNews";
 import MobileNewsButton from "@/features/updates/ui/MobileNewsButton";
 import {
   LEGAL_DOC_EVENT,
@@ -104,8 +95,6 @@ export default function AppShell() {
   const { t } = useTranslation();
   const { state, dispatch } = usePosterContext();
 
-  // Fire once-per-session analytics on load (app_open).
-  useSessionAnalytics();
   const { isMarkerEditorActive } = state;
   const activeMarker =
     state.activeMarkerId !== null
@@ -117,7 +106,6 @@ export default function AppShell() {
   const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
   const [mobileLocationRowVisible, setMobileLocationRowVisible] =
     useState(true);
-  const isDesktopLayout = useIsDesktopLayout();
   const [isMobileViewport, setIsMobileViewport] = useState(false);
 
   // Desktop state
@@ -128,7 +116,6 @@ export default function AppShell() {
   const [desktopLocationRowVisible, setDesktopLocationRowVisible] =
     useState(true);
   const [aboutOpen, setAboutOpen] = useState(false);
-  const [supportPrompt, setSupportPrompt] = useState<SupportPromptState | null>(null);
   const [legalDoc, setLegalDoc] = useState<LegalDocType | null>(null);
   const news = useNews();
   // New features per nav tab; opening a tab marks them seen.
@@ -140,18 +127,10 @@ export default function AppShell() {
       ? { ...hintDots, effects: (hintDots.effects ?? 0) + unseenCampaigns }
       : hintDots;
   const [newsOpen, setNewsOpen] = useState(false);
-  const openNews = async (source: NewsOpenSource) => {
+  const openNews = async () => {
     setAboutOpen(false);
-    if (await news.open(source)) setNewsOpen(true);
+    if (await news.open()) setNewsOpen(true);
   };
-
-  useEffect(() => {
-    const handler = (e: Event) => {
-      setSupportPrompt((e as CustomEvent<SupportPromptState>).detail);
-    };
-    window.addEventListener(SUPPORT_PROMPT_EVENT, handler);
-    return () => window.removeEventListener(SUPPORT_PROMPT_EVENT, handler);
-  }, []);
 
   useEffect(() => {
     const handler = (e: Event) => {
@@ -276,7 +255,7 @@ export default function AppShell() {
     >
       <GeneralHeader onAboutOpen={() => setAboutOpen(true)} />
       <InstallPrompt />
-      <StartupLocationModal onComplete={loadAds} />
+      <StartupLocationModal />
 
       <DesktopNavBar
         activeTab={desktopTab}
@@ -287,7 +266,7 @@ export default function AppShell() {
           setDesktopLocationRowVisible((isVisible) => !isVisible)
         }
         hasUnreadNews={news.hasUnread}
-        onNewsOpen={() => void openNews("nav")}
+        onNewsOpen={() => void openNews()}
         tabDots={tabDots}
       />
 
@@ -306,7 +285,6 @@ export default function AppShell() {
           <DesktopLocationBar />
         </Suspense>
       </div>
-      {isDesktopLayout ? null : <LocationMobileAd />}
       {isMobileViewport && isMarkerEditorActive && activeMarker ? (
         <div
           className="mobile-marker-size-bar"
@@ -378,7 +356,7 @@ export default function AppShell() {
         <ExportFab isMobile={isMobileViewport} />
       </Suspense>
       {isMobileViewport && news.hasUnread ? (
-        <MobileNewsButton onOpen={() => void openNews("mobile_button")} />
+        <MobileNewsButton onOpen={() => void openNews()} />
       ) : null}
 
       <FooterNote />
@@ -391,16 +369,9 @@ export default function AppShell() {
         <Suspense fallback={null}>
           <AboutModal
             onClose={() => setAboutOpen(false)}
-            onNewsOpen={() => void openNews("about")}
+            onNewsOpen={() => void openNews()}
           />
         </Suspense>
-      ) : null}
-      {supportPrompt ? (
-        <SupportModal
-          posterNumber={supportPrompt.posterNumber}
-          variant={supportPrompt.variant}
-          onClose={() => setSupportPrompt(null)}
-        />
       ) : null}
       {legalDoc ? (
         <Suspense fallback={null}>

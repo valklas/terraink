@@ -2,7 +2,6 @@ import { useTranslation } from "react-i18next";
 import { REPO_API_URL, REPO_URL, SOCIAL_INSTAGRAM } from "@/core/config";
 import { useRepoStars } from "@/shared/hooks/useRepoStars";
 import { GitHubIcon, InstagramIcon, DonateIcon, StarIcon } from "@/shared/ui/Icons";
-import { trackEvent } from "@/shared/utils/analytics";
 import LanguageMenu from "@/shared/ui/LanguageMenu";
 import DonateLink from "@/shared/ui/DonateLink";
 
@@ -31,7 +30,6 @@ export default function SocialLinkGroup({ variant }: SocialLinkGroupProps) {
           rel="noreferrer"
           aria-label={t("shell.info.openRepo")}
           title={t("shell.social.githubRepository")}
-          onClick={() => trackEvent("github_click")}
         >
           <GitHubIcon />
           <span className="general-header-github-stars">
@@ -48,7 +46,6 @@ export default function SocialLinkGroup({ variant }: SocialLinkGroupProps) {
           rel="noreferrer"
           aria-label={t("shell.info.follow", { network: "Instagram" })}
           title="Instagram"
-          onClick={() => trackEvent("follow_click", { source: variant })}
         >
           <InstagramIcon />
         </a>

@@ -51,10 +51,10 @@ describe("createPosterFilename", () => {
     ).toBe("san-pedro-de-macoris_miami-night_2026-11-29_1432.png");
   });
 
-  test("uses terraink when the title leaves nothing", () => {
+  test("uses Finki when the title leaves nothing", () => {
     expect(
       createPosterFilename({ ...base, title: "", themeName: "carrara", extension: "pdf" }),
-    ).toBe("terraink_carrara_2026-11-29_1432.pdf");
+    ).toBe("finki_carrara_2026-11-29_1432.pdf");
   });
 
   test("keeps other scripts in the name", () => {
@@ -78,10 +78,10 @@ describe("createPosterFilename", () => {
     ).toBe("2026-11-29_gift-for-mom_dominican-republic_bani.png");
   });
 
-  test("uses terraink when every part is off", () => {
+  test("uses Finki when every part is off", () => {
     const parts = DEFAULT_FILE_NAME_PARTS.map((part) => ({ ...part, on: false }));
     expect(createPosterFilename({ ...base, title: "Baní", themeName: "carrara", parts })).toBe(
-      "terraink.png",
+      "finki.png",
     );
   });
 });

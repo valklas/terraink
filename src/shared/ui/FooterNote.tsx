@@ -14,7 +14,6 @@ import {
 } from "@/features/legal/application/legalDoc";
 import AttributionModal from "@/shared/ui/AttributionModal";
 import MapAttributionLinks from "@/shared/ui/MapAttributionLinks";
-import { trackEvent } from "@/shared/utils/analytics";
 
 /**
  * Legal links point at the build-time static pages so they're real, crawlable
@@ -25,20 +24,11 @@ function handleLegalClick(
   event: React.MouseEvent<HTMLAnchorElement>,
   doc: LegalDocType,
 ) {
-  trackEvent(`${doc}_click`);
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.button !== 0) {
     return;
   }
   event.preventDefault();
   openLegalDoc(doc);
-}
-
-/** Reopens Google's consent dialog so visitors can withdraw or change consent. */
-function handleCookieSettings() {
-  const gfc = (window as any).googlefc;
-  gfc?.callbackQueue?.push({
-    CONSENT_DATA_READY: () => gfc.showRevocationMessage(),
-  });
 }
 
 export default function FooterNote() {
@@ -49,10 +39,6 @@ export default function FooterNote() {
   // These vars hold the raw markdown URLs; the links open the in-app modal.
   const imprintAvailable = Boolean(String(LEGAL_NOTICE_URL ?? "").trim());
   const privacyAvailable = Boolean(String(PRIVACY_URL ?? "").trim());
-  const hasLegalLinks = Boolean(
-    contactEmail || imprintAvailable || privacyAvailable,
-  );
-
   return (
     <footer className="app-footer desktop-footer">
       <div className="desktop-footer-left">
@@ -61,7 +47,6 @@ export default function FooterNote() {
             <a
               className="source-link"
               href={`mailto:${contactEmail}`}
-              onClick={() => trackEvent("email_click")}
             >
               {contactEmail}
             </a>
@@ -86,17 +71,6 @@ export default function FooterNote() {
               {t("shell.footer.privacy")}
             </a>
           )}
-          {hasLegalLinks && " | "}
-          <button
-            type="button"
-            className="source-link"
-            onClick={() => {
-              trackEvent("cookie_settings_click");
-              handleCookieSettings();
-            }}
-          >
-            {t("shell.footer.cookieSettings")}
-          </button>
         </p>
       </div>
 
@@ -137,10 +111,7 @@ export default function FooterNote() {
           aria-label={t("shell.footer.moreAttribution")}
           aria-haspopup="dialog"
           aria-expanded={isAttributionOpen}
-          onClick={() => {
-            trackEvent("attribution_opened");
-            setIsAttributionOpen(true);
-          }}
+          onClick={() => setIsAttributionOpen(true)}
         >
           <InfoIcon />
         </button>

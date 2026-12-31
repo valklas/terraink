@@ -8,8 +8,6 @@ import {
 import { useTranslation } from "react-i18next";
 import { formatCoordinates } from "@/shared/geo/posterBounds";
 import { usePosterContext } from "./PosterContext";
-import MapMobileAd from "@/features/ads/ui/MapMobileAd";
-import SidebarAds from "@/features/ads/ui/SidebarAds";
 import { useIsDesktopLayout } from "@/shared/hooks/useIsDesktopLayout";
 import { useMapSync } from "@/features/map/application/useMapSync";
 import MapPreview from "@/features/map/ui/MapPreview";
@@ -631,13 +629,9 @@ export default function PreviewPanel() {
             posterSize={posterSizeLabel}
             markers={markersLabel}
           />
-          <div className="desktop-right-panel">
-            <SidebarAds />
-          </div>
         </>
       ) : (
         <>
-          <MapMobileAd />
           <SettingsInfo
             location={infoLocationLabel}
             theme={effectiveTheme.name}

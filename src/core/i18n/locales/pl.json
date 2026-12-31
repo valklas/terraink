@@ -5,7 +5,7 @@
       "done": "Gotowe"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Finki",
       "pin": "Pinezka",
       "heart": "Serce",
       "home": "Dom",
@@ -153,12 +153,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Zainstaluj Terraink, aby mieć szybszy dostęp i wygodniejsze korzystanie.",
+      "deferred": "Zainstaluj Finki, aby mieć szybszy dostęp i wygodniejsze korzystanie.",
       "addToHomeScreen": "Dodaj do ekranu głównego",
       "maybeLater": "Może później",
       "diagnostics": "Diagnostyka",
       "iosHint": "Dotknij <share/>, a potem <strong>Do ekranu początkowego</strong>, aby mieć szybszy dostęp i wygodniejsze korzystanie.",
-      "androidHint": "Aby mieć szybszy dostęp i wygodniejsze korzystanie, zainstaluj Terraink z menu przeglądarki: <strong>Zainstaluj aplikację</strong> lub <strong>Dodaj do ekranu głównego</strong>"
+      "androidHint": "Aby mieć szybszy dostęp i wygodniejsze korzystanie, zainstaluj Finki z menu przeglądarki: <strong>Zainstaluj aplikację</strong> lub <strong>Dodaj do ekranu głównego</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Diagnostyka",
@@ -279,7 +279,7 @@
       "longitude": "Długość (opc.)"
     },
     "geo": {
-      "deniedNative": "Dostęp do lokalizacji jest zablokowany. Włącz lokalizację dla Terraink w ustawieniach urządzenia i spróbuj ponownie.",
+      "deniedNative": "Dostęp do lokalizacji jest zablokowany. Włącz lokalizację dla Finki w ustawieniach urządzenia i spróbuj ponownie.",
       "deniedBrowser": "Dostęp do lokalizacji jest zablokowany. Włącz uprawnienie do lokalizacji w ustawieniach przeglądarki i spróbuj ponownie.",
       "unsupported": "Ta przeglądarka nie obsługuje lokalizacji.",
       "insecure": "Lokalizacja wymaga bezpiecznego połączenia (HTTPS).",
@@ -417,7 +417,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink świętuje {{name}}",
+      "title": "Finki świętuje {{name}}",
       "hint": "Wypróbuj nowe motywy.",
       "switch": "Motywy {{name}}",
       "tabHint": "Możesz to zmienić w każdej chwili w zakładce Efekty."
@@ -601,15 +601,6 @@
       "fullDescription": "Użyj pełnych wymiarów przy 300 DPI. Duże eksporty mogą zużywać więcej pamięci lub się nie powieść.",
       "cancel": "Anuluj"
     },
-    "support": {
-      "close": "Zamknij",
-      "headline": "✨ Twój plakat jest gotowy!",
-      "text": "Obserwuj Terraink na Instagramie, by poznać nowe pomysły na mapy, wskazówki projektowe i najnowsze funkcje — i pochwal się swoimi plakatami.",
-      "followUs": "Obserwuj nas",
-      "videoText": "Chcesz wycisnąć więcej z Terraink? Obejrzyj 6-minutowy przewodnik po wszystkich menu.",
-      "videoWatch": "Obejrzyj na YouTube",
-      "videoAlt": "Wideoporadnik Terraink"
-    },
     "errors": {
       "mapNotReady": "Mapa nie jest gotowa.",
       "exportFailed": "Eksport nie powiódł się.",
@@ -671,8 +662,7 @@
     "footer": {
       "imprint": "Nota prawna",
       "privacy": "Prywatność",
-      "cookieSettings": "Cookies",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Stworzone z <heart>❤︎</heart> w Hanowerze, Niemcy",
+      "madeWith": "Finki v{{version}} | © 2026 | Stworzone z <heart>❤︎</heart> w Hanowerze, Niemcy",
       "mapData": "Dane mapy © <link>współtwórcy OpenStreetMap</link>",
       "moreAttribution": "Źródła mapy"
     },
@@ -699,25 +689,22 @@
       "done": "Gotowe",
       "close": "Zamknij: {{title}}"
     },
-    "ad": {
-      "label": "Reklama"
-    },
     "about": {
-      "dialog": "O Terraink"
+      "dialog": "O Finki"
     },
     "info": {
       "helpTitle": "Pomóż nam rosnąć",
-      "helpCopy": "Terraink działa w 100% po stronie klienta i ma otwarty kod. Pomóż nam budować przyszłość sztuki map, współtworząc naszą mapę drogową!",
+      "helpCopy": "Finki działa w 100% po stronie klienta i ma otwarty kod. Pomóż nam budować przyszłość sztuki map, współtworząc naszą mapę drogową!",
       "supportProject": "Wesprzyj projekt",
       "spreadWord": "Poleć dalej",
       "supportMission": "Wesprzyj misję",
       "githubRepo": "GitHub",
-      "openRepo": "Otwórz repozytorium Terraink na GitHub",
-      "starRepo": "Daj gwiazdkę Terraink na GitHub",
+      "openRepo": "Otwórz repozytorium Finki na GitHub",
+      "starRepo": "Daj gwiazdkę Finki na GitHub",
       "star": "Gwiazdka",
       "donate": "Wesprzyj",
-      "donateLabel": "Wesprzyj Terraink darowizną, by pozostał darmowy",
-      "follow": "Obserwuj Terraink na {{network}}",
+      "donateLabel": "Wesprzyj Finki darowizną, by pozostał darmowy",
+      "follow": "Obserwuj Finki na {{network}}",
       "credits": "Podaj źródło, by pomóc innym odkryć to narzędzie",
       "builtWith": {
         "title": "Zbudowano z",
@@ -733,7 +720,7 @@
       "githubRepository": "Repozytorium GitHub"
     },
     "header": {
-      "logoAlt": "Logo Terraink",
+      "logoAlt": "Logo Finki",
       "tagline": "Darmowy kreator plakatów i tapet z map",
       "about": "O nas"
     },
@@ -761,7 +748,7 @@
       "doneEditing": "Gotowe"
     },
     "donate": {
-      "intro": "Wesprzyj Terraink i otwarte projekty, na których działa. Linki otwierają się w nowej karcie."
+      "intro": "Wesprzyj Finki i otwarte projekty, na których działa. Linki otwierają się w nowej karcie."
     }
   },
   "updates": {
@@ -801,7 +788,7 @@
     "error": "Nie udało się wczytać dokumentu — spróbuj ponownie później."
   },
   "meta": {
-    "title": "Terraink: darmowy kreator plakatów i tapet z map",
+    "title": "Finki: darmowy kreator plakatów i tapet z map",
     "description": "Darmowy generator plakatów i tapet z map online. Projektuj własne mapy gotowe do druku dla dowolnego miasta lub miejsca i eksportuj je jako PNG, PDF lub SVG. Bez rejestracji."
   },
   "hints": {

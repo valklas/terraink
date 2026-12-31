@@ -1,10 +1,10 @@
 services:
-  terraink:
+  finki:
     build:
       context: .
       dockerfile: Dockerfile
-    image: terraink:latest
-    container_name: terraink
+    image: finki:latest
+    container_name: finki
     ports:
       - "${APP_PORT:-7200}:80"
     restart: unless-stopped

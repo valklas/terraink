@@ -1,4 +1,4 @@
-# Terraink — Claude Code Guide
+# Finki — Claude Code Guide
 
 ## Commands
 

@@ -4,7 +4,6 @@ import {
   clearRecentLocations,
   listRecentLocations,
   removeRecentLocation,
-  trackEvent,
 } from "@/core/services";
 import type { Location, RecentLocation } from "../domain/types";
 
@@ -53,14 +52,12 @@ export function useRecentLocations(): UseRecentLocationsReturn {
   const removeRecent = useCallback((id: string) => {
     setRecent(removeRecentLocation(id));
     notifyChanged();
-    trackEvent("recent_location_removed");
   }, []);
 
   const clearRecent = useCallback(() => {
     clearRecentLocations();
     setRecent([]);
     notifyChanged();
-    trackEvent("recent_history_cleared");
   }, []);
 
   return { recent, removeRecent, clearRecent };

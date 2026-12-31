@@ -1,8 +1,7 @@
-# Cloudflare Pages response headers.
+# Static hosting response headers.
 #
-# Production is served by Pages, not by nginx.conf — that file only applies to
-# the self-hosted Docker image, so any header set there has to be repeated here
-# to actually reach terraink.app.
+# Hosting adapters can read these rules for the Finki site. The nginx config
+# still applies to the self-hosted Docker image.
 #
 # Note: when several rules match one request, Pages joins duplicate header
 # values with a comma instead of overriding them. Keep the blocks below from
@@ -20,6 +19,5 @@
   Service-Worker-Allowed: /
 
 # Deliberately no /assets/* immutable rule: that directory mixes Vite's
-# content-hashed bundles with verbatim copies from public/assets (banner.png,
-# the favicons, logo.svg). A year of immutable caching would pin those
-# unhashed files, so they keep Pages' default revalidating cache instead.
+# content-hashed bundles with verbatim copies from public/assets. A year of
+# immutable caching would pin unhashed files, so they keep the host defaults.

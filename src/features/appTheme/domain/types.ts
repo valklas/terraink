@@ -8,7 +8,7 @@ export interface AppThemeSpec {
   id: string;
   /** Background color; the app's colors are shifted toward it. */
   bg: string;
-  /** Logo URL; unset = the standard logo. */
+  /** Optional logo URL. The default Finki wordmark is text-only until a logo is provided. */
   logo?: string;
   /** Font family for the app name; unset = the standard face. */
   titleFont?: string;
@@ -18,4 +18,4 @@ export interface AppThemeSpec {
   text?: string;
 }
 
-export const STANDARD_LOGO = "/assets/logo.svg";
+export const STANDARD_LOGO = "/assets/finki.svg";

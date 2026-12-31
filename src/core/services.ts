@@ -75,14 +75,6 @@ export {
   saveFileNameParts,
 } from "@/features/export/infrastructure/fileNamePartsStorage";
 export {
-  loadAllTimeDownloadCount,
-  saveAllTimeDownloadCount,
-} from "@/features/export/infrastructure/downloadCountStorage";
-export {
-  loadVideoGuideState,
-  saveVideoGuideState,
-} from "@/features/export/infrastructure/videoGuideStorage";
-export {
   fetchUpdateReleases,
   resolveUpdateImage,
   loadNewsSeenVersion,
@@ -126,11 +118,6 @@ export {
   loadSeenHints,
   saveSeenHints,
 } from "@/features/hints/infrastructure/hintsSeenStorage";
-
-/* ── Analytics ── */
-
-export { trackEvent, setUserProperty } from "@/core/analytics/gtagAnalytics";
-export { loadAds } from "@/core/ads/adsenseLoader";
 
 /* ── Legal docs ── */
 

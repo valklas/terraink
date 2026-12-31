@@ -6,6 +6,7 @@ import {
   DEFAULT_DISTANCE_METERS,
   DEFAULT_LAT,
   DEFAULT_LON,
+  APP_NAME,
 } from "@/core/config";
 import { geocodeLocation, reverseGeocodeCoordinates } from "@/core/services";
 import { GEOLOCATION_TIMEOUT_MS } from "@/features/map/infrastructure";
@@ -297,8 +298,8 @@ export default function StartupLocationModal({
         aria-label={campaign.name}
       >
         <div className="startup-location-logo-wrap" aria-hidden="true">
-          <img className="startup-location-logo" src={logo} alt="" />
-          <p className="startup-location-app-name">Terraink</p>
+          {logo ? <img className="startup-location-logo" src={logo} alt="" /> : null}
+          <p className="startup-location-app-name">{APP_NAME}</p>
         </div>
         <div className="startup-location-card is-visible">
           <CampaignIntro campaign={campaign} {...campaignSwitch} />
@@ -322,8 +323,8 @@ export default function StartupLocationModal({
       aria-labelledby="startup-location-title"
     >
       <div className="startup-location-logo-wrap" aria-hidden="true">
-        <img className="startup-location-logo" src={logo} alt="" />
-        <p className="startup-location-app-name">Terraink</p>
+        {logo ? <img className="startup-location-logo" src={logo} alt="" /> : null}
+        <p className="startup-location-app-name">{APP_NAME}</p>
       </div>
 
       <div className="startup-location-card is-visible">

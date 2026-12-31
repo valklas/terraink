@@ -3,7 +3,6 @@ import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import { DONATION_LINKS, type DonationLink } from "@/core/config";
 import { CloseIcon, ExternalLinkIcon } from "@/shared/ui/Icons";
-import { trackEvent } from "@/shared/utils/analytics";
 
 interface DonateLinkProps {
   className: string;
@@ -36,7 +35,6 @@ export default function DonateLink({ className, children, fallback = null }: Don
         referrerPolicy="no-referrer"
         aria-label={label}
         title={label}
-        onClick={() => trackEvent("donate_click", { target: link.name })}
       >
         {children}
       </a>
@@ -51,10 +49,7 @@ export default function DonateLink({ className, children, fallback = null }: Don
         aria-label={label}
         title={label}
         aria-haspopup="dialog"
-        onClick={() => {
-          trackEvent("donate_open");
-          setOpen(true);
-        }}
+        onClick={() => setOpen(true)}
       >
         {children}
       </button>
@@ -104,7 +99,6 @@ function DonateModal({ links, onClose }: { links: DonationLink[]; onClose: () =>
                 target="_blank"
                 rel="noopener noreferrer"
                 referrerPolicy="no-referrer"
-                onClick={() => trackEvent("donate_click", { target: link.name })}
               >
                 <span className="donate-modal-link-text">
                   <span className="donate-modal-link-name">{link.name}</span>

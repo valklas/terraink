@@ -5,7 +5,7 @@
       "done": "Fertig"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Finki",
       "pin": "Pin",
       "heart": "Herz",
       "home": "Haus",
@@ -151,12 +151,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Installiere Terraink für schnelleren Zugriff und ein besseres Erlebnis.",
+      "deferred": "Installiere Finki für schnelleren Zugriff und ein besseres Erlebnis.",
       "addToHomeScreen": "Zum Home-Bildschirm",
       "maybeLater": "Später",
       "diagnostics": "Diagnose",
       "iosHint": "Tippe auf <share/> und dann auf <strong>Zum Home-Bildschirm</strong> für schnelleren Zugriff und ein besseres Erlebnis.",
-      "androidHint": "Für schnelleren Zugriff und ein besseres Erlebnis installiere Terraink über das Browsermenü: <strong>App installieren</strong> oder <strong>Zum Startbildschirm hinzufügen</strong>"
+      "androidHint": "Für schnelleren Zugriff und ein besseres Erlebnis installiere Finki über das Browsermenü: <strong>App installieren</strong> oder <strong>Zum Startbildschirm hinzufügen</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Installationsdiagnose",
@@ -277,7 +277,7 @@
       "longitude": "Längengrad (optional)"
     },
     "geo": {
-      "deniedNative": "Der Standortzugriff ist blockiert. Aktiviere den Standort für Terraink in den Geräteeinstellungen und versuche es erneut.",
+      "deniedNative": "Der Standortzugriff ist blockiert. Aktiviere den Standort für Finki in den Geräteeinstellungen und versuche es erneut.",
       "deniedBrowser": "Der Standortzugriff ist blockiert. Aktiviere die Standortberechtigung in den Browsereinstellungen und versuche es erneut.",
       "unsupported": "Standortabfrage wird in diesem Browser nicht unterstützt.",
       "insecure": "Für die Standortabfrage ist eine sichere Verbindung (HTTPS) nötig.",
@@ -413,7 +413,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink feiert {{name}}",
+      "title": "Finki feiert {{name}}",
       "hint": "Probier die neuen Designs aus.",
       "switch": "{{name}}-Themen",
       "tabHint": "Das kannst du jederzeit im Tab Effekte ändern."
@@ -597,15 +597,6 @@
       "fullDescription": "Volle 300-DPI-Abmessungen verwenden. Große Exporte benötigen mehr Speicher oder können fehlschlagen.",
       "cancel": "Abbrechen"
     },
-    "support": {
-      "close": "Schließen",
-      "headline": "✨ Dein Poster ist fertig!",
-      "text": "Folge Terraink auf Instagram für frische Kartenideen, Designtipps und die neuesten Funktionen – und zeig uns deine Poster.",
-      "followUs": "Folge uns",
-      "videoText": "Mehr aus Terraink herausholen? Sieh dir die 6-Minuten-Anleitung zu allen Menüs an.",
-      "videoWatch": "Auf YouTube ansehen",
-      "videoAlt": "Terraink-Videoanleitung"
-    },
     "errors": {
       "mapNotReady": "Die Karte ist noch nicht bereit.",
       "exportFailed": "Export fehlgeschlagen.",
@@ -667,8 +658,7 @@
     "footer": {
       "imprint": "Impressum",
       "privacy": "Datenschutz",
-      "cookieSettings": "Cookie-Einstellungen",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Mit <heart>❤︎</heart> in Hannover, Deutschland gemacht",
+      "madeWith": "Finki v{{version}} | © 2026 | Mit <heart>❤︎</heart> in Hannover, Deutschland gemacht",
       "mapData": "Kartendaten © <link>OpenStreetMap-Mitwirkende</link>",
       "moreAttribution": "Weitere Kartenquellen"
     },
@@ -695,25 +685,22 @@
       "done": "Fertig",
       "close": "{{title}} schließen"
     },
-    "ad": {
-      "label": "Anzeige"
-    },
     "about": {
-      "dialog": "Über Terraink"
+      "dialog": "Über Finki"
     },
     "info": {
       "helpTitle": "Hilf uns zu wachsen",
-      "helpCopy": "Terraink läuft zu 100 % im Browser und ist Open Source. Hilf uns, die Zukunft der Kartenkunst zu gestalten, und trage zu unserer Roadmap bei!",
+      "helpCopy": "Finki läuft zu 100 % im Browser und ist Open Source. Hilf uns, die Zukunft der Kartenkunst zu gestalten, und trage zu unserer Roadmap bei!",
       "supportProject": "Unterstützen",
       "spreadWord": "Weitersagen",
       "supportMission": "Unterstützen",
       "githubRepo": "GitHub",
-      "openRepo": "Terraink-Repository auf GitHub öffnen",
-      "starRepo": "Terraink auf GitHub mit einem Stern versehen",
+      "openRepo": "Finki-Repository auf GitHub öffnen",
+      "starRepo": "Finki auf GitHub mit einem Stern versehen",
       "star": "Stern",
       "donate": "Spenden",
-      "donateLabel": "Unterstütze Terraink und spende, damit es kostenlos bleibt",
-      "follow": "Terraink auf {{network}} folgen",
+      "donateLabel": "Unterstütze Finki und spende, damit es kostenlos bleibt",
+      "follow": "Finki auf {{network}} folgen",
       "credits": "Nenne die Quelle, damit andere das Tool entdecken",
       "builtWith": {
         "title": "Erstellt mit",
@@ -729,7 +716,7 @@
       "githubRepository": "GitHub-Repository"
     },
     "header": {
-      "logoAlt": "Terraink-Logo",
+      "logoAlt": "Finki-Logo",
       "tagline": "Kostenloser Kartenposter- & Hintergrundbild-Generator",
       "about": "Info"
     },
@@ -757,7 +744,7 @@
       "doneEditing": "Fertig"
     },
     "donate": {
-      "intro": "Unterstütze Terraink und die offenen Projekte dahinter. Links öffnen sich in einem neuen Tab."
+      "intro": "Unterstütze Finki und die offenen Projekte dahinter. Links öffnen sich in einem neuen Tab."
     }
   },
   "updates": {
@@ -797,7 +784,7 @@
     "error": "Dokument konnte nicht geladen werden – bitte versuche es später erneut."
   },
   "meta": {
-    "title": "Terraink: Kostenloser Kartenposter- & Wallpaper-Generator",
+    "title": "Finki: Kostenloser Kartenposter- & Wallpaper-Generator",
     "description": "Kostenloser Online-Generator für Kartenposter und Wallpaper. Gestalte individuelle, druckfertige Kartenkunst für jede Stadt oder jeden Ort – Export als PNG, PDF oder SVG. Ohne Anmeldung."
   },
   "hints": {

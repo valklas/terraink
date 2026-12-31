@@ -5,7 +5,7 @@
       "done": "Klaar"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Finki",
       "pin": "Pin",
       "heart": "Hart",
       "home": "Huis",
@@ -151,12 +151,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Installeer Terraink voor snellere toegang.",
+      "deferred": "Installeer Finki voor snellere toegang.",
       "addToHomeScreen": "Zet op beginscherm",
       "maybeLater": "Later",
       "diagnostics": "Diagnose",
       "iosHint": "Tik op <share/> en dan op <strong>Zet op beginscherm</strong> voor snellere toegang en een betere ervaring.",
-      "androidHint": "Voor snellere toegang en een betere ervaring installeer je Terraink via het browsermenu: <strong>App installeren</strong> of <strong>Toevoegen aan startscherm</strong>"
+      "androidHint": "Voor snellere toegang en een betere ervaring installeer je Finki via het browsermenu: <strong>App installeren</strong> of <strong>Toevoegen aan startscherm</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Installatiediagnose",
@@ -277,7 +277,7 @@
       "longitude": "Lengte (optioneel)"
     },
     "geo": {
-      "deniedNative": "Locatietoegang is geblokkeerd. Schakel locatie voor Terraink in via de instellingen van je apparaat en probeer het opnieuw.",
+      "deniedNative": "Locatietoegang is geblokkeerd. Schakel locatie voor Finki in via de instellingen van je apparaat en probeer het opnieuw.",
       "deniedBrowser": "Locatietoegang is geblokkeerd. Schakel locatietoestemming in via je browserinstellingen en probeer het opnieuw.",
       "unsupported": "Locatie wordt niet ondersteund door deze browser.",
       "insecure": "Locatie vereist HTTPS.",
@@ -413,7 +413,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink viert {{name}}",
+      "title": "Finki viert {{name}}",
       "hint": "Probeer de nieuwe thema's.",
       "switch": "{{name}}-thema's",
       "tabHint": "Je kunt dit altijd wijzigen in het tabblad Effecten."
@@ -597,15 +597,6 @@
       "fullDescription": "Gebruik de volledige afmetingen bij 300 DPI. Grote exports kunnen meer geheugen gebruiken of mislukken.",
       "cancel": "Annuleren"
     },
-    "support": {
-      "close": "Sluiten",
-      "headline": "✨ Je poster is klaar!",
-      "text": "Volg Terraink op Instagram voor frisse kaartideeën, ontwerptips en de nieuwste functies — en laat de posters zien die je maakt.",
-      "followUs": "Volg ons",
-      "videoText": "Meer uit Terraink halen? Bekijk de gids van 6 minuten over alle menu's.",
-      "videoWatch": "Bekijk op YouTube",
-      "videoAlt": "Terraink-videogids"
-    },
     "errors": {
       "mapNotReady": "De kaart is nog niet klaar.",
       "exportFailed": "Exporteren mislukt.",
@@ -667,8 +658,7 @@
     "footer": {
       "imprint": "Colofon",
       "privacy": "Privacy",
-      "cookieSettings": "Cookies",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Gemaakt met <heart>❤︎</heart> in Hannover, Duitsland",
+      "madeWith": "Finki v{{version}} | © 2026 | Gemaakt met <heart>❤︎</heart> in Hannover, Duitsland",
       "mapData": "Kaartgegevens © <link>OpenStreetMap contributors</link>",
       "moreAttribution": "Meer vermeldingen"
     },
@@ -695,25 +685,22 @@
       "done": "Klaar",
       "close": "{{title}} sluiten"
     },
-    "ad": {
-      "label": "Advertentie"
-    },
     "about": {
-      "dialog": "Over Terraink"
+      "dialog": "Over Finki"
     },
     "info": {
       "helpTitle": "Help ons groeien",
-      "helpCopy": "Terraink draait 100% in je browser en is open source. Help mee de toekomst van kaartkunst te bouwen door bij te dragen aan onze roadmap!",
+      "helpCopy": "Finki draait 100% in je browser en is open source. Help mee de toekomst van kaartkunst te bouwen door bij te dragen aan onze roadmap!",
       "supportProject": "Steun het project",
       "spreadWord": "Vertel het door",
       "supportMission": "Steun de missie",
       "githubRepo": "GitHub-repo",
-      "openRepo": "Terraink-repo op GitHub openen",
-      "starRepo": "Ster Terraink op GitHub",
+      "openRepo": "Finki-repo op GitHub openen",
+      "starRepo": "Ster Finki op GitHub",
       "star": "Ster",
       "donate": "Doneren",
-      "donateLabel": "Doneer om Terraink gratis te houden",
-      "follow": "Volg Terraink op {{network}}",
+      "donateLabel": "Doneer om Finki gratis te houden",
+      "follow": "Volg Finki op {{network}}",
       "credits": "Vermeld de bron zodat anderen de tool ontdekken",
       "builtWith": {
         "title": "Gemaakt met",
@@ -729,7 +716,7 @@
       "githubRepository": "GitHub-repository"
     },
     "header": {
-      "logoAlt": "Terraink-logo",
+      "logoAlt": "Finki-logo",
       "tagline": "Gratis kaartposters en achtergronden",
       "about": "Over"
     },
@@ -757,7 +744,7 @@
       "doneEditing": "Klaar"
     },
     "donate": {
-      "intro": "Steun Terraink en de open projecten waarop het draait. Links openen in een nieuw tabblad."
+      "intro": "Steun Finki en de open projecten waarop het draait. Links openen in een nieuw tabblad."
     }
   },
   "updates": {
@@ -797,7 +784,7 @@
     "error": "Dit document kon niet worden geladen — probeer het later opnieuw."
   },
   "meta": {
-    "title": "Terraink: gratis maker van kaartposters en wallpapers",
+    "title": "Finki: gratis maker van kaartposters en wallpapers",
     "description": "Gratis online generator voor kaartposters en wallpapers. Ontwerp eigen, drukklare kaartkunst van elke stad of locatie en exporteer als PNG, PDF of SVG. Geen account nodig."
   },
   "hints": {

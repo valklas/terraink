@@ -5,7 +5,7 @@
       "done": "Done"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Finki",
       "pin": "Pin",
       "heart": "Heart",
       "home": "Home",
@@ -151,12 +151,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Install Terraink for faster access and a better experience.",
+      "deferred": "Install Finki for faster access and a better experience.",
       "addToHomeScreen": "Add to Home Screen",
       "maybeLater": "Maybe later",
       "diagnostics": "Diagnostics",
       "iosHint": "Tap <share/> then <strong>Add to Home Screen</strong> for faster access and a better experience.",
-      "androidHint": "For faster access and a better experience, install Terraink from your browser menu: <strong>Install app</strong> or <strong>Add to Home screen</strong>"
+      "androidHint": "For faster access and a better experience, install Finki from your browser menu: <strong>Install app</strong> or <strong>Add to Home screen</strong>"
     },
     "diagnostics": {
       "ariaLabel": "Install diagnostics",
@@ -277,7 +277,7 @@
       "longitude": "Longitude (optional)"
     },
     "geo": {
-      "deniedNative": "Location access is blocked. Enable location for Terraink in your device Settings, then try again.",
+      "deniedNative": "Location access is blocked. Enable location for Finki in your device Settings, then try again.",
       "deniedBrowser": "Location access is blocked. Enable location permission in your browser settings, then try again.",
       "unsupported": "Location is not supported in this browser.",
       "insecure": "Location requires a secure connection (HTTPS).",
@@ -413,7 +413,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink is celebrating {{name}}",
+      "title": "Finki is celebrating {{name}}",
       "hint": "Try the new themes.",
       "switch": "{{name}} themes",
       "tabHint": "You can change this anytime in the Effects tab."
@@ -597,15 +597,6 @@
       "fullDescription": "Use the full 300 DPI dimensions. Large exports may use more memory or fail.",
       "cancel": "Cancel"
     },
-    "support": {
-      "close": "Close",
-      "headline": "✨ Your poster is ready!",
-      "text": "Follow Terraink on Instagram for fresh map ideas, design tips, and the latest features — and show off the posters you make.",
-      "followUs": "Follow us",
-      "videoText": "Want to get more out of Terraink? Watch the 6-minute guide to every menu.",
-      "videoWatch": "Watch on YouTube",
-      "videoAlt": "Terraink video guide"
-    },
     "errors": {
       "mapNotReady": "Map is not ready.",
       "exportFailed": "Export failed.",
@@ -667,8 +658,7 @@
     "footer": {
       "imprint": "Imprint",
       "privacy": "Data Privacy",
-      "cookieSettings": "Cookie Settings",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | Made with <heart>❤︎</heart> in Hannover, Germany",
+      "madeWith": "Finki v{{version}} | © 2026 | Made with <heart>❤︎</heart> in Hannover, Germany",
       "mapData": "Map data © <link>OpenStreetMap contributors</link>",
       "moreAttribution": "More map attribution"
     },
@@ -695,25 +685,22 @@
       "done": "Done",
       "close": "Close {{title}}"
     },
-    "ad": {
-      "label": "Advertisement"
-    },
     "about": {
-      "dialog": "About Terraink"
+      "dialog": "About Finki"
     },
     "info": {
       "helpTitle": "Help Us Grow",
-      "helpCopy": "Terraink is 100% client-side and open-source. Help us build the future of map art by contributing to our roadmap!",
+      "helpCopy": "Finki is 100% client-side and open-source. Help us build the future of map art by contributing to our roadmap!",
       "supportProject": "Support the project",
       "spreadWord": "Spread the word",
       "supportMission": "Support the mission",
       "githubRepo": "GitHub Repo",
-      "openRepo": "Open Terraink repository on GitHub",
-      "starRepo": "Star Terraink on GitHub",
+      "openRepo": "Open Finki repository on GitHub",
+      "starRepo": "Star Finki on GitHub",
       "star": "Star",
       "donate": "Donate",
-      "donateLabel": "Support Terraink and donate to keep it free",
-      "follow": "Follow Terraink on {{network}}",
+      "donateLabel": "Support Finki and donate to keep it free",
+      "follow": "Follow Finki on {{network}}",
       "credits": "Include credits to help others discover the tool",
       "builtWith": {
         "title": "Built with",
@@ -729,7 +716,7 @@
       "githubRepository": "GitHub repository"
     },
     "header": {
-      "logoAlt": "Terraink logo",
+      "logoAlt": "Finki logo",
       "tagline": "Free Map Poster & Wallpaper Creator",
       "about": "About"
     },
@@ -757,7 +744,7 @@
       "doneEditing": "Done Editing"
     },
     "donate": {
-      "intro": "Support Terraink and the open projects it runs on. Links open in a new tab."
+      "intro": "Support Finki and the open projects it runs on. Links open in a new tab."
     }
   },
   "updates": {
@@ -797,7 +784,7 @@
     "error": "Couldn't load this document — please try again later."
   },
   "meta": {
-    "title": "Terraink: Free Map Poster & Wallpaper Creator",
+    "title": "Finki: Free Map Poster & Wallpaper Creator",
     "description": "Free online map poster and wallpaper generator. Design custom, print-ready map art for any city or location — export as PNG, PDF, or SVG. No sign-up required."
   },
   "hints": {

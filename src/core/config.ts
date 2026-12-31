@@ -1,6 +1,8 @@
 /* ────── App config constants ────── */
 /* Migrated from src/constants/appConfig.js — env-independent values */
 
+export const APP_NAME = "Finki";
+
 export const CM_PER_INCH = 2.54;
 
 export const MIN_POSTER_CM = 4;
@@ -42,46 +44,6 @@ export const DEFAULT_LON = 9.732;
 export const DEFAULT_CITY = "Hanover";
 export const DEFAULT_COUNTRY = "Germany";
 
-/** True only while the dev server runs; false in every build. */
-export const IS_DEV_SERVER: boolean = import.meta.env.DEV === true;
-
-const isOn = (value: unknown): boolean =>
-  String(value ?? "")
-    .trim()
-    .toLowerCase() === "true";
-
-/** Every ad is OFF unless its VITE_ADS_*_ENABLED is set to "true". */
-export const ADS_SIDEBAR_ENABLED = isOn(
-  import.meta.env.VITE_ADS_SIDEBAR_ENABLED,
-);
-export const ADS_MAP_MOBILE_ENABLED = isOn(
-  import.meta.env.VITE_ADS_MAP_MOBILE_ENABLED,
-);
-export const ADS_LOCATION_MOBILE_ENABLED = isOn(
-  import.meta.env.VITE_ADS_LOCATION_MOBILE_ENABLED,
-);
-export const ADS_LIST_ENABLED = isOn(import.meta.env.VITE_ADS_LIST_ENABLED);
-
-export const ADSENSE_AD_CLIENT = import.meta.env.VITE_ADSENSE_AD_CLIENT ?? "";
-export const AD_SIDEBAR_DESKTOP = import.meta.env.VITE_AD_SIDEBAR_DESKTOP ?? "";
-export const AD_SIDEBAR_DESKTOP_2 =
-  import.meta.env.VITE_AD_SIDEBAR_DESKTOP_2 ?? "";
-export const AD_MAP_MOBILE = import.meta.env.VITE_AD_MAP_MOBILE ?? "";
-export const AD_LOCATION_MOBILE =
-  import.meta.env.VITE_AD_LOCATION_MOBILE ?? "";
-
-/** Units for the theme and layout lists, one per list and kind of device. */
-export const AD_LIST_UNITS = {
-  theme: {
-    desktop: import.meta.env.VITE_AD_THEME_DESKTOP ?? "",
-    mobile: import.meta.env.VITE_AD_THEME_MOBILE ?? "",
-  },
-  layout: {
-    desktop: import.meta.env.VITE_AD_LAYOUT_DESKTOP ?? "",
-    mobile: import.meta.env.VITE_AD_LAYOUT_MOBILE ?? "",
-  },
-};
-
 export const REPO_URL = import.meta.env.VITE_REPO_URL ?? "";
 export const REPO_API_URL = import.meta.env.VITE_REPO_API_URL ?? "";
 export const CONTACT_EMAIL = import.meta.env.VITE_CONTACT_EMAIL ?? "";
@@ -96,12 +58,6 @@ export const SOCIAL_REDDIT = import.meta.env.VITE_SOCIAL_REDDIT ?? "";
 export const SOCIAL_THREADS = import.meta.env.VITE_SOCIAL_THREADS ?? "";
 export const SOCIAL_YOUTUBE = import.meta.env.VITE_SOCIAL_YOUTUBE ?? "";
 export const KOFI_URL = import.meta.env.VITE_KOFI_URL ?? "";
-
-/** The complete video guide, offered after downloads. Replace to change the video. */
-export const VIDEO_GUIDE_URL =
-  import.meta.env.VITE_VIDEO_GUIDE_URL ?? "https://youtu.be/Eitp-_LAqlc";
-/** Self-hosted thumbnail (no request to YouTube until the user clicks). */
-export const VIDEO_GUIDE_THUMBNAIL = "/assets/video-guide.jpg";
 
 export interface DonationLink {
   name: string;
@@ -142,7 +98,7 @@ export const DEVELOPER_NAME = import.meta.env.VITE_DEVELOPER_NAME ?? "";
 export const DEVELOPER_PROFILE_URL =
   import.meta.env.VITE_DEVELOPER_PROFILE_URL ?? "";
 export const APP_CREDIT_URL =
-  import.meta.env.VITE_APP_CREDIT_URL ?? "terraink.app";
+  import.meta.env.VITE_APP_CREDIT_URL ?? APP_NAME;
 export const APP_VERSION = String(
   import.meta.env.VITE_APP_VERSION ?? "0.0.0",
 ).trim();

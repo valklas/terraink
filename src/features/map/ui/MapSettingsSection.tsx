@@ -1,6 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
-import ListAd from "@/features/ads/ui/ListAd";
 import { createCustomLayoutOption } from "@/features/layout/infrastructure/layoutRepository";
 import {
   DISPLAY_PALETTE_KEYS,
@@ -683,7 +682,7 @@ export default function MapSettingsSection({
           </div>
         ) : (
           <div className="layout-inline-groups" ref={layoutGroupsRef}>
-            {layoutGroups.map((group, index) => (
+            {layoutGroups.map((group) => (
               <section key={group.id} className="layout-inline-group">
                 <h3>{t(`layout.groups.${group.id}`, { defaultValue: group.name })}</h3>
                 <div className="layout-inline-list card-scroll-list">
@@ -696,7 +695,6 @@ export default function MapSettingsSection({
                     />
                   ))}
                 </div>
-                {index === 0 ? <ListAd list="layout" /> : null}
               </section>
             ))}
           </div>

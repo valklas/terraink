@@ -5,7 +5,7 @@
       "done": "完了"
     },
     "icons": {
-      "app-marker": "Terraink",
+      "app-marker": "Finki",
       "pin": "ピン",
       "heart": "ハート",
       "home": "ホーム",
@@ -150,12 +150,12 @@
   },
   "install": {
     "prompt": {
-      "deferred": "Terrainkをインストールすると、すばやく快適に使えます。",
+      "deferred": "Finkiをインストールすると、すばやく快適に使えます。",
       "addToHomeScreen": "ホーム画面に追加",
       "maybeLater": "あとで",
       "diagnostics": "診断",
       "iosHint": "<share/>をタップして<strong>ホーム画面に追加</strong>を選ぶと、すばやく快適に使えます。",
-      "androidHint": "すばやく快適に使うには、ブラウザのメニューからTerrainkをインストールしてください：<strong>アプリをインストール</strong>または<strong>ホーム画面に追加</strong>"
+      "androidHint": "すばやく快適に使うには、ブラウザのメニューからFinkiをインストールしてください：<strong>アプリをインストール</strong>または<strong>ホーム画面に追加</strong>"
     },
     "diagnostics": {
       "ariaLabel": "インストール診断",
@@ -276,7 +276,7 @@
       "longitude": "経度（任意）"
     },
     "geo": {
-      "deniedNative": "位置情報へのアクセスがブロックされています。端末の設定でTerrainkの位置情報を許可してから、もう一度お試しください。",
+      "deniedNative": "位置情報へのアクセスがブロックされています。端末の設定でFinkiの位置情報を許可してから、もう一度お試しください。",
       "deniedBrowser": "位置情報へのアクセスがブロックされています。ブラウザの設定で位置情報を許可してから、もう一度お試しください。",
       "unsupported": "このブラウザは位置情報に対応していません。",
       "insecure": "位置情報の利用には安全な接続（HTTPS）が必要です。",
@@ -411,7 +411,7 @@
   },
   "campaigns": {
     "intro": {
-      "title": "Terraink で {{name}} を楽しもう",
+      "title": "Finki で {{name}} を楽しもう",
       "hint": "新しいテーマを試してみよう。",
       "switch": "{{name}}テーマ",
       "tabHint": "エフェクトタブでいつでも変更できます。"
@@ -595,15 +595,6 @@
       "fullDescription": "300 DPI の指定寸法を使用します。大きな書き出しはメモリを多く使い、失敗する場合があります。",
       "cancel": "キャンセル"
     },
-    "support": {
-      "close": "閉じる",
-      "headline": "✨ ポスターができました！",
-      "text": "InstagramでTerrainkをフォローして、マップのアイデアやデザインのコツ、最新機能をチェックしましょう。作ったポスターもぜひ見せてください。",
-      "followUs": "フォローする",
-      "videoText": "Terraink をもっと活用したい方へ。全メニューを 6 分で紹介するガイドをご覧ください。",
-      "videoWatch": "YouTube で見る",
-      "videoAlt": "Terraink 動画ガイド"
-    },
     "errors": {
       "mapNotReady": "マップの準備ができていません。",
       "exportFailed": "書き出しに失敗しました。",
@@ -665,8 +656,7 @@
     "footer": {
       "imprint": "運営者情報",
       "privacy": "プライバシー",
-      "cookieSettings": "Cookie設定",
-      "madeWith": "Terraink™ v{{version}} | © 2026 | ドイツ・ハノーファーで <heart>❤︎</heart> を込めて制作",
+      "madeWith": "Finki v{{version}} | © 2026 | ドイツ・ハノーファーで <heart>❤︎</heart> を込めて制作",
       "mapData": "地図データ © <link>OpenStreetMap contributors</link>",
       "moreAttribution": "その他の地図クレジット"
     },
@@ -693,25 +683,22 @@
       "done": "完了",
       "close": "{{title}}を閉じる"
     },
-    "ad": {
-      "label": "広告"
-    },
     "about": {
-      "dialog": "Terrainkについて"
+      "dialog": "Finkiについて"
     },
     "info": {
       "helpTitle": "開発を応援",
-      "helpCopy": "Terrainkは完全にクライアント側で動くオープンソースです。ロードマップに参加して、マップアートの未来をいっしょに作りましょう！",
+      "helpCopy": "Finkiは完全にクライアント側で動くオープンソースです。ロードマップに参加して、マップアートの未来をいっしょに作りましょう！",
       "supportProject": "プロジェクトを応援",
       "spreadWord": "シェアする",
       "supportMission": "活動を応援",
       "githubRepo": "GitHubリポジトリ",
-      "openRepo": "GitHubでTerrainkのリポジトリを開く",
-      "starRepo": "GitHubでTerrainkにスターを付ける",
+      "openRepo": "GitHubでFinkiのリポジトリを開く",
+      "starRepo": "GitHubでFinkiにスターを付ける",
       "star": "スター",
       "donate": "寄付",
-      "donateLabel": "Terrainkを無料で続けるために寄付で応援",
-      "follow": "{{network}}でTerrainkをフォロー",
+      "donateLabel": "Finkiを無料で続けるために寄付で応援",
+      "follow": "{{network}}でFinkiをフォロー",
       "credits": "クレジットを入れて、このツールを広めましょう",
       "builtWith": {
         "title": "使用サービス",
@@ -727,7 +714,7 @@
       "githubRepository": "GitHubリポジトリ"
     },
     "header": {
-      "logoAlt": "Terrainkのロゴ",
+      "logoAlt": "Finkiのロゴ",
       "tagline": "無料のマップポスター・壁紙メーカー",
       "about": "概要"
     },
@@ -755,7 +742,7 @@
       "doneEditing": "編集を終了"
     },
     "donate": {
-      "intro": "Terraink と、それを支えるオープンなプロジェクトを応援できます。リンクは新しいタブで開きます。"
+      "intro": "Finki と、それを支えるオープンなプロジェクトを応援できます。リンクは新しいタブで開きます。"
     }
   },
   "updates": {
@@ -795,7 +782,7 @@
     "error": "このドキュメントを読み込めませんでした。しばらくしてからもう一度お試しください。"
   },
   "meta": {
-    "title": "Terraink: 無料の地図ポスター・壁紙作成ツール",
+    "title": "Finki: 無料の地図ポスター・壁紙作成ツール",
     "description": "無料のオンライン地図ポスター・壁紙ジェネレーター。好きな都市や場所の印刷に対応したオリジナル地図アートをデザインし、PNG、PDF、SVGで書き出せます。登録不要。"
   },
   "hints": {

@@ -22,8 +22,6 @@ import {
   type ThemeCategoryId,
 } from "../domain/themeCategories";
 import { useFavoriteThemes } from "../application/useFavoriteThemes";
-import ListAd from "@/features/ads/ui/ListAd";
-import { LIST_AD_ORDER, orderAroundAd } from "@/features/ads/domain/listAd";
 import AppThemeFollowSwitch from "@/features/appTheme/ui/AppThemeFollowSwitch";
 
 /** The mark of "All": every category's color. */
@@ -136,11 +134,9 @@ export default function ThemeSummarySection({
     />
   );
 
-  // `inList`: the cards are the list with an ad between them.
-  const savedCards = (inList = false) =>
-    savedThemes.map((saved, index) =>
+  const savedCards = () =>
+    savedThemes.map((saved) =>
       renderCard(savedThemeToOption(saved), {
-        order: inList ? orderAroundAd(index) : undefined,
         onDelete: () => onDeleteSavedTheme(saved.id),
         deleteAriaLabel: t("theme.summary.deleteSavedAria", { name: saved.name }),
       }),
@@ -184,14 +180,10 @@ export default function ThemeSummarySection({
             : t(`theme.categories.${category}`);
   const listCards: ReactNode[] =
     category === "favorites"
-      ? favoriteOptions.map((option, index) =>
-          renderCard(option, { order: orderAroundAd(index) }),
-        )
+      ? favoriteOptions.map((option) => renderCard(option))
       : category === "saved"
-        ? savedCards(true)
-        : visibleThemes.map((option, index) =>
-            renderCard(option, { order: orderAroundAd(index) }),
-          );
+        ? savedCards()
+        : visibleThemes.map((option) => renderCard(option));
   const emptyText =
     category === "favorites"
       ? t("theme.summary.favoritesEmpty")
@@ -250,7 +242,7 @@ export default function ThemeSummarySection({
         title={listTitle}
         ariaLabel={t("theme.summary.themeOptionsAria")}
         className="theme-section--main"
-        listClassName="theme-card-list--with-ad"
+        listClassName="theme-card-list"
         listRef={listRef}
         cards={listCards}
         emptyText={emptyText}
@@ -267,11 +259,7 @@ export default function ThemeSummarySection({
             </div>
           </>
         }
-      >
-        {/* Last in the page and placed between the cards by its order, so
-            another filter only changes the cards and never this ad. */}
-        <ListAd list="theme" order={LIST_AD_ORDER} />
-      </ThemeListSection>
+      />
     </div>
   );
 }

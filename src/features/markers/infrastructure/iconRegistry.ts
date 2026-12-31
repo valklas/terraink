@@ -22,6 +22,7 @@ import {
 import { IoMdFlower } from "react-icons/io";
 import { SlTarget } from "react-icons/sl";
 import type { MarkerIconDefinition } from "@/features/markers/domain/types";
+import { APP_NAME } from "@/core/config";
 import { MARKER_FEATURED_ICON_COUNT } from "@/features/markers/infrastructure/constants";
 
 function createSvgIcon(id: string, label: string, component: IconType) {
@@ -53,7 +54,7 @@ function createImageIcon(id: string, label: string, sourcePath: string) {
 }
 
 export const predefinedMarkerIcons: MarkerIconDefinition[] = [
-  createImageIcon("app-marker", "Terraink", "/assets/marker.svg"),
+  createImageIcon("app-marker", APP_NAME, "/assets/marker.svg"),
   createSvgIcon("pin", "Pin", FaLocationDot),
   createSvgIcon("heart", "Heart", FaHeart),
   createSvgIcon("home", "Home", FaHouse),
